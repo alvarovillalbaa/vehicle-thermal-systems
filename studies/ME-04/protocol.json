@@ -1,0 +1,10 @@
+{
+  "id": "ME-04",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Can a channel layout and fixed pump setting tolerate uncertain heat load?",
+  "design": "Compare parallel and series cooling over six equal-envelope flows. Minimize hydraulic input under 45 C peak and 5 K cell spread. Train at base heat and a hot low-contact corner. Withhold inlet, duty, contact and restriction combinations. Check the first law and time-step refinement.",
+  "primary_metric": "Temperature-constraint violations and pumping work in kJ.",
+  "reference": "https://docs.pybamm.org/en/v25.8.0/source/examples/notebooks/models/thermal-models.html",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
